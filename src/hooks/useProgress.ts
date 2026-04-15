@@ -28,11 +28,11 @@ export function useProgress() {
 
   const completeLocation = useCallback((locationId: string) => {
     setProgress(prev => {
+      // No-op if already completed — prevents double-counting index
+      if (prev.completedLocations.includes(locationId)) return prev
       const next: GameProgress = {
         ...prev,
-        completedLocations: prev.completedLocations.includes(locationId)
-          ? prev.completedLocations
-          : [...prev.completedLocations, locationId],
+        completedLocations: [...prev.completedLocations, locationId],
         currentLocationIndex: prev.currentLocationIndex + 1,
       }
       saveProgress(next)

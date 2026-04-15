@@ -24,6 +24,13 @@ export function useSound(audioUnlocked: boolean) {
         preload: true,
       })
     })
+    return () => {
+      // Unload all Howl instances to free audio resources on unmount
+      names.forEach(name => {
+        howlsRef.current[name]?.unload()
+        delete howlsRef.current[name]
+      })
+    }
   }, [audioUnlocked])
 
   const play = useCallback((name: SoundName) => {
