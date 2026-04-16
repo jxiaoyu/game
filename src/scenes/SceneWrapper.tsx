@@ -1,5 +1,5 @@
 import { useState, useCallback } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence } from 'framer-motion'
 import type { Location, ScenePhase } from '../types'
 import { GuideCharacter } from '../components/GuideCharacter'
 import { KnowledgeCard } from '../components/KnowledgeCard'
