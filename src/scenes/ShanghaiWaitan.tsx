@@ -316,8 +316,8 @@ export function ShanghaiWaitan({ currentTaskIndex, onTaskComplete }: ShanghaiWai
         ))}
         {/* Dome */}
         <ellipse cx="174" cy="106" rx="34" ry="16" fill={lightsOn ? '#988840' : '#B8A860'} />
-        <ellipse cx="174" cy="93" rx="20" ry="16" fill={lightsOn ? '#A89448" : '#C8B86A'} />
-        <ellipse cx="174" cy="82" rx="10" ry="12" fill={lightsOn ? '#B09A48" : '#D0C060'} />
+        <ellipse cx="174" cy="93" rx="20" ry="16" fill={lightsOn ? '#A89448' : '#C8B86A'} />
+        <ellipse cx="174" cy="82" rx="10" ry="12" fill={lightsOn ? '#B09A48' : '#D0C060'} />
         <circle cx="174" cy="72" r="4" fill={lightsOn ? '#C8A830' : '#E0C040'} />
         {/* Arched windows */}
         {[
